@@ -28,7 +28,7 @@ Entities are grouped under one Home Assistant device. The stable device identifi
 
 - Home Assistant
 - The official MeshCore Home Assistant integration, installed and configured first
-- A MeshCore Team Edition sender transmitting valid `#TEL:` channel messages (Firmware: https://github.com/tmacinc/MeshCore-TEAM)
+- A MeshCore Team Edition sender transmitting valid `#TEL:` channel messages (Firmware: https://github.com/tmacinc/MeshCore)
 
 For multiple MeshCore companion receivers, add one instance of this integration per companion.
 
