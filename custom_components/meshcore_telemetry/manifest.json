@@ -1,0 +1,10 @@
+{
+  "domain": "meshcore_telemetry",
+  "name": "MeshCore Team Telemetry",
+  "codeowners": ["@hilitec"],
+  "config_flow": true,
+  "documentation": "https://github.com/hilitec/ha-meshcore-team-telemetry",
+  "issue_tracker": "https://github.com/hilitec/ha-meshcore-team-telemetry/issues",
+  "iot_class": "local_push",
+  "version": "1.0.4"
+}
