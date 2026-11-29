@@ -2,6 +2,8 @@
 
 A Home Assistant custom integration that listens to `meshcore_message` events from the official MeshCore integration and dynamically creates entities for contacts sending MeshCore Team Edition `#TEL:` messages.
 
+[![Open your Home Assistant instance and open a repository inside HACS.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=hilitec&repository=ha-meshcore-team-telemetry&category=integration)
+
 **Current release:** `1.0.4`  
 **Integration domain:** `meshcore_telemetry`
 
