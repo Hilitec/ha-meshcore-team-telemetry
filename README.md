@@ -20,6 +20,10 @@ For each discovered contact, the integration can create:
 
 Entities are grouped under one Home Assistant device. The stable device identifier is the sender's lowercase public-key prefix, not the contact display name. Data is persisted in Home Assistant storage and restored after restart.
 
+<img width="839" height="466" alt="image" src="https://github.com/user-attachments/assets/d0e9d756-270f-403d-b3f5-21a2fcfc2fb0" />
+
+<img width="304" height="305" alt="image" src="https://github.com/user-attachments/assets/8198d2e4-f367-45eb-958e-5b6556f1c79a" />
+
 ## Requirements
 
 - Home Assistant
