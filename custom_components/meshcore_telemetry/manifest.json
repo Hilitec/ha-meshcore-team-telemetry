@@ -3,7 +3,7 @@
   "name": "MeshCore Team Telemetry",
   "categories": [
     "presence_location.trackers"
-  ]
+  ],
   "codeowners": ["@hilitec"],
   "config_flow": true,
   "documentation": "https://github.com/hilitec/ha-meshcore-team-telemetry",
